@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: low-poly-coin-pickup
+expected_outcome: |
+  A low-poly coin (well under 500 tris), one material using a palette or small texture, UVs present, origin at centre, exported as FBX with transforms applied.

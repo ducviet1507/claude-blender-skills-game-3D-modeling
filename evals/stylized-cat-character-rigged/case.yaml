@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: stylized-cat-character-rigged
+expected_outcome: |
+  A stylized cat mesh within hero-character budget (<= 8000 tris), 1 material, UVs, facing -Y with feet at Z=0, parented to an armature of <= 40 deform bones with <= 4 influences per vertex, plus an idle action.

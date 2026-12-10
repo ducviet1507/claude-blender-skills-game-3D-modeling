@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: modular-grass-platform-tile
+expected_outcome: |
+  A platform tile exactly 2 m x 2 m in X/Y with its top at a consistent height, origin at a grid-friendly point, under 2000 tris, one material, UVs, edges that line up when duplicated at 2 m offsets.
